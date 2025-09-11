@@ -5,4 +5,7 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes: []
-  m_configObjects: {}
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 8e0a6e0e0860442b3b688bb399b2acf9, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: a0d1104b64c074819b7201fffc3c7dcc, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 59d268a79f9b54a35852b517f8703a56, type: 2}
